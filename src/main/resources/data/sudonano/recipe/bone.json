@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bone_meal",
+    "minecraft:bone_meal",
+    [
+      "minecraft:calcite"
+    ]
+  ],
+  "result": {
+    "id": "minecraft:bone",
+    "count": 2
+  }
+}

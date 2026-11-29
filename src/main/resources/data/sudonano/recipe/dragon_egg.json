@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EOE",
+    "OHO",
+    "EOE"
+  ],
+  "key": {
+    "E": "minecraft:ender_pearl",
+    "O": "minecraft:obsidian",
+    "H": "minecraft:dragon_head"
+  },
+  "result": "minecraft:dragon_egg"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:smooth_basalt",
+    "minecraft:white_dye",
+    "minecraft:white_dye",
+    "minecraft:white_dye",
+    "minecraft:white_dye",
+    "minecraft:white_dye",
+    "minecraft:white_dye",
+    "minecraft:white_dye",
+    "minecraft:white_dye"
+  ],
+  "result": "minecraft:calcite"
+}

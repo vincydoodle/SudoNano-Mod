@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WSW",
+    "W W",
+    "W W"
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "W": "minecraft:stick"
+  },
+  "result": {
+    "id": "minecraft:scaffolding",
+    "count": 4
+  }
+}

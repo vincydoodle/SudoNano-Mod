@@ -3,15 +3,15 @@
 	"id": "sudonano",
 	"version": "${version}",
 	"name": "SudoNano",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "The mod for my server that adds fun little things.",
 	"authors": [
 		"Me!"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://sudonano.com",
+		"sources": "https://github.com/Vincydoodle/SudoNano-Mod"
 	},
-	"license": "CC0-1.0",
+	"license": "Apache 2.0",
 	"icon": "assets/sudonano/icon.png",
 	"environment": "*",
 	"entrypoints": {

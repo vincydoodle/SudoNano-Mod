@@ -1,5 +1,7 @@
 package com.sudonano.mod
 
+import init.Items
+import init.Tabs
 import net.fabricmc.api.ModInitializer
 import net.minecraft.resources.Identifier
 import org.slf4j.LoggerFactory
@@ -10,9 +12,8 @@ object SudoNano : ModInitializer {
 	private val LOGGER = LoggerFactory.getLogger(MOD_ID)
 
 	override fun onInitialize() {
-		// This code runs as soon as Minecraft is in a mod-load-ready state.
-		// However, some things (like resources) may still be uninitialized.
-		// Proceed with mild caution.
+		Items.initialize()
+		Tabs.initialize()
 
 		LOGGER.info("SudoNano is initialized")
 	}

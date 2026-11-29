@@ -20,8 +20,8 @@ object Tabs {
         .icon { ItemStack(Items.SUSPICIOUS_SUBSTANCE) }
         .title(Component.translatable("creativeTab.sudonano"))
         .displayItems { params, output ->
-            output.accept(Items.DUSTY_SUBSTANCE)
             output.accept(Items.SUSPICIOUS_SUBSTANCE)
+            output.accept(Blocks.STEEL_BLOCK.asItem());
         }
         .build()
 

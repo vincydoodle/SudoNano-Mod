@@ -29,8 +29,8 @@
 		],
 		"fabric-datagen": [
 			{
-				"value": "com.sudonano.mod.client.SudoNanoDataGenerator",
-				"adapter": "kotlin"
+				"adapter": "kotlin",
+				"value": "com.sudonano.mod.datagen.SudoNanoDataGenerator"
 			}
 		]
 	},

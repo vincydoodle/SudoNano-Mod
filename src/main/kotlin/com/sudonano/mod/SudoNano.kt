@@ -1,5 +1,6 @@
 package com.sudonano.mod
 
+import init.Blocks
 import init.Items
 import init.Tabs
 import net.fabricmc.api.ModInitializer
@@ -14,6 +15,7 @@ object SudoNano : ModInitializer {
 	override fun onInitialize() {
 		Items.initialize()
 		Tabs.initialize()
+		Blocks.initialize()
 
 		LOGGER.info("SudoNano is initialized")
 	}

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "sudonano:item/suspicious_substance"
+    "model": "sudonano:block/sulfuric_slime_block"
   }
 }

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "sulfur_slime_block",
+  "ingredients": [
+    "sudonano:purified_sulfur",
+    "sudonano:purified_sulfur",
+    "sudonano:purified_sulfur",
+    "sudonano:purified_sulfur",
+    "minecraft:honey_block",
+    "sudonano:purified_sulfur",
+    "sudonano:purified_sulfur",
+    "sudonano:purified_sulfur",
+    "sudonano:purified_sulfur"
+  ],
+  "result": {
+    "id": "sudonano:sulfuric_slime_block",
+    "count": 1
+  }
+}

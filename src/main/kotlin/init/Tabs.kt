@@ -17,11 +17,12 @@ object Tabs {
     )
 
     val CUSTOM_CREATIVE_TAB: CreativeModeTab = FabricCreativeModeTab.builder()
-        .icon { ItemStack(Items.SUSPICIOUS_SUBSTANCE) }
+        .icon { ItemStack(Items.PURIFIED_SULFUR) }
         .title(Component.translatable("creativeTab.sudonano"))
         .displayItems { params, output ->
-            output.accept(Items.SUSPICIOUS_SUBSTANCE)
-            output.accept(Blocks.STEEL_BLOCK.asItem());
+            output.accept(Items.SULFURIC_SLIME)
+            output.accept(Items.PURIFIED_SULFUR)
+            output.accept(Blocks.SULFURIC_SLIME_BLOCK.asItem());
         }
         .build()
 

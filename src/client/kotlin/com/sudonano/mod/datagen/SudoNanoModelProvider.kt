@@ -11,11 +11,12 @@ import net.minecraft.client.data.models.model.ModelTemplates
 
 class SudoNanoModelProvider(output: FabricPackOutput) : FabricModelProvider(output) {
     override fun generateBlockStateModels(blockStateModelGenerator: BlockModelGenerators) {
-        blockStateModelGenerator.createTrivialCube(Blocks.STEEL_BLOCK)
+        blockStateModelGenerator.createTrivialCube(Blocks.SULFURIC_SLIME_BLOCK)
     }
 
     override fun generateItemModels(itemModelGenerator: ItemModelGenerators) {
-        itemModelGenerator.generateFlatItem(Items.SUSPICIOUS_SUBSTANCE, ModelTemplates.FLAT_ITEM)
+        itemModelGenerator.generateFlatItem(Items.SULFURIC_SLIME, ModelTemplates.FLAT_ITEM)
+        itemModelGenerator.generateFlatItem(Items.PURIFIED_SULFUR, ModelTemplates.FLAT_ITEM)
     }
 
     override fun getName(): String {

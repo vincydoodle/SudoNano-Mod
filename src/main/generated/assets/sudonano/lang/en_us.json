@@ -1,4 +1,6 @@
 {
-  "block.sudonano.steel_block": "Steel Block",
-  "item.sudonano.suspicious_substance": "Sus Stuff"
+  "block.sudonano.sulfuric_slime_block": "Sulfuric Slime Block",
+  "creativeTab.sudonano": "SudoNano Stuff",
+  "item.sudonano.purified_sulfur": "Purified Sulfur",
+  "item.sudonano.sulfuric_slime": "Sulfuric Slime"
 }

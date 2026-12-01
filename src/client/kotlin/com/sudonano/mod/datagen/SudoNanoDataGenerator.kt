@@ -9,5 +9,6 @@ class SudoNanoDataGenerator : DataGeneratorEntrypoint {
         val pack: FabricDataGenerator.Pack = fabricDataGenerator.createPack()
         pack.addProvider(::SudoNanoEnglishLangProvider)
         pack.addProvider(::SudoNanoModelProvider)
+        pack.addProvider(::SudoNanoBlockLootTableProvider)
     }
 }

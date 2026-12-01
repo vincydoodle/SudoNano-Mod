@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "sudonano:block/steel_block"
+    "model": "sudonano:item/purified_sulfur"
   }
 }

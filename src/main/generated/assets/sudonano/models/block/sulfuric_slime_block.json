@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "sudonano:block/steel_block"
+    "all": "sudonano:block/sulfuric_slime_block"
   }
 }

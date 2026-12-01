@@ -3,3 +3,4 @@
 /build/
 /run/
 /.kotlin/
+/src/main/generated/.cache/

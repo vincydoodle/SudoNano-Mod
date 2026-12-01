@@ -27,32 +27,18 @@ import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntPr
 import java.util.function.Consumer
 
 object Items {
-    val SUSPICIOUS_SUBSTANCE: Item = register(
-            create("suspicious_substance"),
+    val SULFURIC_SLIME: Item = register(
+            create("sulfuric_slime"),
             ::Item,
             Item.Properties()
-                .food(
-                    FoodProperties
-                        .Builder()
-                        .nutrition(2)
-                        .saturationModifier(0.1f)
-                        .alwaysEdible()
-                        .build(),
-                    Consumables.defaultFood()
-                        .onConsume(
-                            ApplyStatusEffectsConsumeEffect(
-                                MobEffectInstance(
-                                    MobEffects.POISON,
-                                    8 * 20,
-                                    2,
-                                ),
-                                1.0f,
-                            ),
-                        ).build(),
-                )
-                .cookingFuel(ContextIntProviders.COOKING_TIME_BLAZE_ROD)
         )
 
+    val PURIFIED_SULFUR: Item = register(
+        create("purified_sulfur"),
+        ::Item,
+        Item.Properties()
+            .cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_ITEMS_SMALL)
+    )
 
     //region Functions
 

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "minecraft:sulfur_spike",
+  "result": {
+    "id": "sudonano:purified_sulfur",
+    "count": 4
+  },
+  "experience": 2,
+  "cookingtime": 150
+}

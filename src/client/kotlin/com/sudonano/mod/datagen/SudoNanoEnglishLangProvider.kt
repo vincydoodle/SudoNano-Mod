@@ -14,7 +14,9 @@ class SudoNanoEnglishLangProvider(
         holderLookup: HolderLookup.Provider,
         translationBuilder: TranslationBuilder
     ) {
-        translationBuilder.add("item.sudonano.suspicious_substance", "Sus Stuff")
-        translationBuilder.add("block.sudonano.steel_block", "Steel Block")
+        translationBuilder.add("item.sudonano.purified_sulfur", "Purified Sulfur")
+        translationBuilder.add("item.sudonano.sulfuric_slime", "Sulfuric Slime")
+        translationBuilder.add("block.sudonano.sulfuric_slime_block", "Sulfuric Slime Block")
+        translationBuilder.add("creativeTab.sudonano", "SudoNano Stuff")
     }
 }
